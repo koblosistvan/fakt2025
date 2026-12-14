@@ -29,7 +29,6 @@ class Autok:
         adat = sor.strip().split()
         self.lehajto = adat[1]
         self.ido_ke = adat[2]
-        
 
         
 
