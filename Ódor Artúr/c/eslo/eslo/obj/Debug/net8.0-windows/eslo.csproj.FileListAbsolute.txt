@@ -1,0 +1,17 @@
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\bin\Debug\net8.0-windows\eslo.exe
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\bin\Debug\net8.0-windows\eslo.deps.json
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\bin\Debug\net8.0-windows\eslo.runtimeconfig.json
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\bin\Debug\net8.0-windows\eslo.dll
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\bin\Debug\net8.0-windows\eslo.pdb
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.Form1.resources
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.csproj.GenerateResource.cache
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.AssemblyInfoInputs.cache
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.AssemblyInfo.cs
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.csproj.CoreCompileInputs.cache
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.sourcelink.json
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.dll
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\refint\eslo.dll
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.pdb
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\eslo.genruntimeconfig.cache
+C:\Users\europa04\Documents\fakt2025\Ódor Artúr\c\eslo\eslo\obj\Debug\net8.0-windows\ref\eslo.dll
