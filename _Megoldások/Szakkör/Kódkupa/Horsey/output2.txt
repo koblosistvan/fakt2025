@@ -1,13 +1,4 @@
-NO
-NO
-NO
-NO
-NO
-NO
-NO
-NO
-NO
-NO
-NO
-NO
-NO
+YES1
+YES6
+NO4
+NO3
